@@ -1,0 +1,18 @@
+{
+  "name": "node-calculator-api",
+  "version": "1.0.0",
+  "description": "Minimal Express calculator REST API used as a PR-review-bot test fixture",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
