@@ -1,10 +1,10 @@
 import express from 'express';
-import { add, subtract, multiply, divide } from './calculator.js';
+import { add, subtract, multiply, divide, modulo, power } from './calculator.js';
 
 const app = express();
 app.use(express.json());
 
-const OPERATIONS = { add, subtract, multiply, divide };
+const OPERATIONS = { add, subtract, multiply, divide, modulo, power };
 
 function parseOperands(req) {
   const a = Number(req.body?.a);

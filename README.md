@@ -33,4 +33,6 @@ npm test
 | POST   | `/calc/subtract` | same              | same                 |
 | POST   | `/calc/multiply` | same              | same                 |
 | POST   | `/calc/divide`   | same              | same (b ≠ 0)         |
+| POST   | `/calc/modulo`   | same              | same (b ≠ 0)         |
+| POST   | `/calc/power`    | `{ "a": base, "b": exp }` | `{ "result": n }` |
 | GET    | `/health`      | —                   | `{ "status": "ok" }` |
