@@ -1,8 +1,14 @@
 import express from 'express';
+import path from 'path';
+import { fileURLToPath } from 'url';
 import { add, subtract, multiply, divide } from './calculator.js';
 
 const app = express();
 app.use(express.json());
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const publicDir = path.resolve(__dirname, '../public');
 
 const OPERATIONS = { add, subtract, multiply, divide };
 
@@ -31,6 +37,8 @@ app.post('/calc/:op', (req, res, next) => {
 });
 
 app.get('/health', (_req, res) => res.json({ status: 'ok' }));
+
+app.use(express.static(publicDir));
 
 app.use((err, _req, res, _next) => {
   res.status(err.status ?? 500).json({ error: err.message });
