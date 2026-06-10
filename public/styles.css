@@ -1,0 +1,135 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  color: #1f2933;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.calculator {
+  width: min(100%, 520px);
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.calculator h1 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: #52606d;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.field label,
+.operation-group-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.field input,
+.field select,
+.submit-button,
+.operation-button {
+  width: 100%;
+  border: 1px solid #cbd2d9;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.field input,
+.field select {
+  padding: 12px;
+}
+
+.operation-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.operation-button,
+.submit-button {
+  cursor: pointer;
+  padding: 12px 16px;
+  background: #fff;
+}
+
+.operation-button.active {
+  background: #0f62fe;
+  color: #fff;
+  border-color: #0f62fe;
+}
+
+.submit-button {
+  background: #111827;
+  color: #fff;
+  border-color: #111827;
+  font-weight: 700;
+}
+
+.submit-button:disabled,
+.operation-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.message {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+}
+
+.message.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.message.loading {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.result-card {
+  margin-top: 16px;
+  padding: 16px;
+  background: #ecfdf3;
+  border: 1px solid #86efac;
+  border-radius: 8px;
+}
+
+.result-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #166534;
+  margin-bottom: 4px;
+}
+
+.result-value {
+  font-size: 2rem;
+  font-weight: 700;
+}

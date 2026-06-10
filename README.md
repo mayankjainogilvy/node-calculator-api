@@ -10,7 +10,11 @@ npm install
 npm start
 ```
 
-Then:
+Then open `http://localhost:3000` in your browser to use the calculator UI.
+The frontend is served by the same Express app and sends real requests to the
+existing calculator API endpoints.
+
+You can also call the API directly:
 
 ```bash
 curl -X POST http://localhost:3000/calc/add \
