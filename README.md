@@ -10,7 +10,16 @@ npm install
 npm start
 ```
 
-Then:
+Then you can either use the browser UI at `http://localhost:3000/` or call the API directly.
+
+Browser UI:
+
+1. Open `http://localhost:3000/` in your browser.
+2. Enter two numbers.
+3. Choose an operation.
+4. Click **Calculate** to send a real request to the calculator API and view the result or any error message.
+
+API example:
 
 ```bash
 curl -X POST http://localhost:3000/calc/add \
@@ -34,3 +43,4 @@ npm test
 | POST   | `/calc/multiply` | same              | same                 |
 | POST   | `/calc/divide`   | same              | same (b ≠ 0)         |
 | GET    | `/health`      | —                   | `{ "status": "ok" }` |
+| GET    | `/`            | —                   | React calculator UI     |
