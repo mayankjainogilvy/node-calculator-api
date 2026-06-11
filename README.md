@@ -10,7 +10,7 @@ npm install
 npm start
 ```
 
-Then:
+Then visit the browser UI at `http://localhost:3000/` for a calculator interface, or call the API directly:
 
 ```bash
 curl -X POST http://localhost:3000/calc/add \
@@ -25,6 +25,10 @@ curl -X POST http://localhost:3000/calc/add \
 npm test
 ```
 
+## UI
+
+A no-build React frontend is now served by the same Express app at `/`. It lets a user enter two numbers, choose an operation, submit the calculation, and see API results or errors directly in the browser.
+
 ## Endpoints
 
 | Method | Path           | Body                | Response             |
@@ -34,3 +38,4 @@ npm test
 | POST   | `/calc/multiply` | same              | same                 |
 | POST   | `/calc/divide`   | same              | same (b ≠ 0)         |
 | GET    | `/health`      | —                   | `{ "status": "ok" }` |
+| GET    | `/`            | —                   | Calculator browser UI |
