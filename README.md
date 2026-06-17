@@ -10,7 +10,9 @@ npm install
 npm start
 ```
 
-Then:
+Then open the browser UI at http://localhost:3000/ to perform calculations through the React frontend.
+
+You can still call the API directly:
 
 ```bash
 curl -X POST http://localhost:3000/calc/add \
@@ -18,6 +20,16 @@ curl -X POST http://localhost:3000/calc/add \
   -d '{"a": 2, "b": 3}'
 # => {"result": 5}
 ```
+
+### Browser UI
+
+The frontend is served by the same Express app and sends real requests to the existing calculator API endpoints.
+
+Features:
+- enter two numbers
+- choose add, subtract, multiply, or divide
+- submit the calculation and view the API result
+- see helpful validation or API error messages, including divide-by-zero errors
 
 ## Test
 
